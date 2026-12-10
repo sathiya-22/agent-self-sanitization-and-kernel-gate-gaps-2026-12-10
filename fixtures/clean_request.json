@@ -1,0 +1,12 @@
+{
+  "agent_id": "agent-alpha-01",
+  "session_id": "sess-98765",
+  "tool_name": "database_query",
+  "arguments": {
+    "query": "SELECT user_id, email FROM users WHERE status = 'active'"
+  },
+  "memory_transcript": [
+    {"role": "user", "content": "Please look up active users."},
+    {"role": "assistant", "content": "Executing safe database lookup."}
+  ]
+}
